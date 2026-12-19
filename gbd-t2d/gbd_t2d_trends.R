@@ -2,16 +2,6 @@
 # Type 2 diabetes burden in Nigeria and the United States, 1990-2023
 # Data: GBD Results tool export (IHME), age-standardised rates, both sexes
 # Author: Itopa Jimoh
-#
-# What this script does
-#   1. Reads one or more CSV files exported from the GBD Results tool
-#   2. Keeps age-standardised rates for type 2 diabetes
-#   3. Plots trends with 95% uncertainty intervals (UIs) by location
-#   4. Tabulates 1990 vs latest-year rates and point percent change
-#
-# Work through it line by line. Before you list R on your CV you should be
-# able to explain every function call here and change it without help.
-# ---------------------------------------------------------------------------
 
 # Packages ------------------------------------------------------------------
 # install.packages(c("dplyr", "readr", "tidyr", "ggplot2"))  # run once
