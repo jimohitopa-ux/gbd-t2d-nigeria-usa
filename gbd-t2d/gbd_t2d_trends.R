@@ -89,6 +89,8 @@ change_table <- t2d |>
 # draws, not the summary bounds. GBD publishes those UIs in its papers;
 # the Results tool can also return "Percent change" as a metric. Do NOT
 # compute a UI for change by subtracting lowers and uppers.
+# NOTE on uncertainty: a UI for percent change needs GBD's draws. I checked (Dec 2026): 
+# the Results tool and GBD Compare give change without UIs, so 02_validation_checks.R compares 1990 and 2023 UIs instead.
 
 write_csv(change_table, file.path(output_dir, "t2d_change_table.csv"))
 print(change_table, width = Inf)
